@@ -1,0 +1,6 @@
+{
+  "name": "GapFinder AI",
+  "description": "AI-powered diagnostic study assistant with strict citation-grounded RAG, gap analysis, and exam-weighted revision planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
